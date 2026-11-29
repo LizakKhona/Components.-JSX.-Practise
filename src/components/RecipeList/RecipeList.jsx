@@ -1,17 +1,18 @@
 import RecipeInfo from "../RecipeInfo/RecipeInfo";
 import PropTypes from "prop-types";
+import { RecipeListElem } from "./RecipeList.styled";
 
 const RecipeList = ({ recipes }) => (
   // console.log(props.recipes)
   // const { recipes } = props.recipes
-  <ul>
+  <RecipeListElem>
     {recipes.map((recipe, index) => (
         
         <li key={index}>
             <RecipeInfo recipe={recipe}/>
         </li>
     ))}
-  </ul>
+  </RecipeListElem>
 );
 
 export default RecipeList

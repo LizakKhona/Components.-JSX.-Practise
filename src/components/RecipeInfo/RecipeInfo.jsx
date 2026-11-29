@@ -1,8 +1,11 @@
 import { FaBell } from "react-icons/fa";
 import { FaCookieBite } from "react-icons/fa";
-import { FaAward } from "react-icons/fa6";
+// import { FaAward } from "react-icons/fa6";
 import { IoPeople } from "react-icons/io5";
 import PropTypes from "prop-types";
+import Difficulty from "../Difficulty/Difficulty";
+import { RecipeInfoElem } from "./RecipeInfo.styled";
+
 
 
 export default function RecipeInfo({ recipe }) {
@@ -10,22 +13,23 @@ export default function RecipeInfo({ recipe }) {
   const { image, name, time, calories, difficulty, servings} = recipe;
 
   return (
-    <div>
-      <img src={image} alt={name} width="300" />
-      <h2>{name}</h2>
+    <RecipeInfoElem style={difficulty === 2 ? {backgroundColor: "orange"} : {backgroundColor: "wheat"}}>
+      <img src={image} alt={name} width="250" />
+      <h2 style={{maxWidth: 250}}>{name}</h2>
       <p>
         <FaBell color={"blue"} /> Time: {time}
       </p>
       <p>
         <FaCookieBite color={"yellow"} /> Calories: {calories}
       </p>
-      <p>
+      {/* <p>
         <FaAward color={"red"} size={17} /> Difficulty: {difficulty}
-      </p>
+      </p> */}
+      <Difficulty value={difficulty}/>
       <p>
         <IoPeople color={"green"} /> Servings: {servings}
       </p>
-    </div>
+    </RecipeInfoElem>
   );
 }
 
