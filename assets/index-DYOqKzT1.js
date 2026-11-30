@@ -23,8 +23,8 @@ margin: 0;
   font-size: 20px;
   padding: 10px;
   border-radius: 8px;
-  
-`;function Sr({recipe:e}){let{image:t,name:n,time:r,calories:i,difficulty:a,servings:o}=e;return(0,j.jsxs)(xr,{style:a===2?{backgroundColor:`orange`}:{backgroundColor:`wheat`},children:[(0,j.jsx)(`img`,{src:t,alt:n,width:`250`}),(0,j.jsx)(`h2`,{style:{maxWidth:250},children:n}),(0,j.jsxs)(`p`,{children:[(0,j.jsx)(pr,{color:`blue`}),` Time: `,r]}),(0,j.jsxs)(`p`,{children:[(0,j.jsx)(fr,{color:`yellow`}),` Calories: `,i]}),(0,j.jsx)(br,{value:a}),(0,j.jsxs)(`p`,{children:[(0,j.jsx)(mr,{color:`green`}),` Servings: `,o]})]})}Sr.PropTypes={image:_r.default.string,name:_r.default.string,time:_r.default.string,calories:_r.default.number,difficulty:_r.default.number,servings:_r.default.number};var Cr=qn.ul`
+  background-color: ${e=>e.difficulty===2?`orange`:`wheat`};
+`;function Sr({recipe:e}){let{image:t,name:n,time:r,calories:i,difficulty:a,servings:o}=e;return(0,j.jsxs)(xr,{difficulty:a,children:[(0,j.jsx)(`img`,{src:t,alt:n,width:`250`}),(0,j.jsx)(`h2`,{style:{maxWidth:250},children:n}),(0,j.jsxs)(`p`,{children:[(0,j.jsx)(pr,{color:`blue`}),` Time: `,r]}),(0,j.jsxs)(`p`,{children:[(0,j.jsx)(fr,{color:`yellow`}),` Calories: `,i]}),(0,j.jsx)(br,{value:a}),(0,j.jsxs)(`p`,{children:[(0,j.jsx)(mr,{color:`green`}),` Servings: `,o]})]})}Sr.PropTypes={image:_r.default.string,name:_r.default.string,time:_r.default.string,calories:_r.default.number,difficulty:_r.default.number,servings:_r.default.number};var Cr=qn.ul`
 width: 100%;
 display: flex;
 column-gap: 10px;
