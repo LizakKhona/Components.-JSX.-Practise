@@ -9,4 +9,5 @@ export const RecipeInfoElem = styled.div`
   font-size: 20px;
   padding: 10px;
   border-radius: 8px;
+  background-color: ${props => props.difficulty === 2 ? "orange" : "wheat"};
 `;

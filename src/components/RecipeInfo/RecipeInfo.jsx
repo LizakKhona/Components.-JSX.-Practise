@@ -13,7 +13,7 @@ export default function RecipeInfo({ recipe }) {
   const { image, name, time, calories, difficulty, servings} = recipe;
 
   return (
-    <RecipeInfoElem style={difficulty === 2 ? {backgroundColor: "orange"} : {backgroundColor: "wheat"}}>
+    <RecipeInfoElem difficulty={difficulty} >
       <img src={image} alt={name} width="250" />
       <h2 style={{maxWidth: 250}}>{name}</h2>
       <p>
